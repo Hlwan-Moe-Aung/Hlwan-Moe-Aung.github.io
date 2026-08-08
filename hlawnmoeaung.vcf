@@ -1,0 +1,20 @@
+BEGIN:VCARD
+VERSION:3.0
+N:Aung;Hlawn Moe;;;
+FN:Hlawn Moe Aung
+ORG:Eureka
+ADR;TYPE=WORK:
+TITLE:CTO
+TEL;TYPE=CELL:+959455751005
+TEL;TYPE=WORK:
+TEL;TYPE=HOME:
+TEL;TYPE=MSG:
+EMAIL;TYPE=WORK:moe980200@gmail.com
+URL;TYPE=Digital Business Card:
+URL:
+URL;TYPE=Location:https://maps.app.goo.gl/iZRu8N8skYA9Avar8
+URL;TYPE=GitHub:https://github.com/Hlwan-Moe-Aung
+KEY;TYPE=PGP;ENCODING=b:
+NOTE:Eureka is a technology-driven startup turning everyday problems into practical digital solutions, starting with a platform that connects customers, tailors, and local fashion businesses.
+UID:EnBizCard-100093212
+END:VCARD
